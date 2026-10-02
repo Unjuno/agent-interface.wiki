@@ -16,6 +16,12 @@ The detailed repository ledger is [docs/IDEAS_AND_OUTCOMES.md](https://github.co
 | Pending effects + bounded authority | Preserve unresolved effects as dependencies and bound physical authority. Finite escrow evidence is scoped; counterexamples and live distributed-system limits remain. |
 | Evidence integrity | Preserve first outcomes and counterexamples; distinguish proxies from measured tokens, bytes, performance, and task results. |
 
+## Latest reconciliation — 2026-10-02 17:03 UTC follow-up
+
+Selected new outcome; other changes from the latest bounded Issue/PR search remain to be reconciled. No experiment was performed by this indexing task.
+
+- [#6613](https://github.com/Unjuno/agent-interface/issues/6613), OPEN — **Separate EDF deadline successor also retained FAIL_HYPOTHESIS.** Fresh40 seeds20000–20039 ×3 strata ×3 policies, distinct from the earlier service-debt A01 failure. One native local WSL2 CPU candidate and one independent raw-only auditor, both exit0,360/360 schedule rows replayed,5/5 corruptions rejected,retries0. Asymmetric on-time optional completions per trace: EDF1.80 versus FIFO2.65 and shortest-service4.95; burst/recovery EDF1.025 versus FIFO1.70 also missed the frozen noninferiority floor. Mandatory events and hard-eligibility/accounting gates passed: audit agreement is not hypothesis success. Wrong-working-directory launch wrapper failed before starting the auditor; corrected command invoked the auditor once, not a scientific retry. The auditor independently derives metrics/disposition but does not compare the candidate's redundant summary envelope. [PR #6763](https://github.com/Unjuno/agent-interface/pull/6763) is OPEN/unmerged; local sparse-index checking limitation remains, hosted CI not inferred. No container/GPU/model/GUI, human fairness, real authorization/safety or product benefit; earlier service-debt FAIL and provenance STOP remain unchanged. [First outcome](https://github.com/Unjuno/agent-interface/issues/6613#issuecomment-5957160329).
+
 ## Latest reconciliation — 2026-10-02 16:12 UTC follow-up
 
 Selected proposals, setup outcomes and preservation changes; no experiment or resource operation was performed by this indexing task.
