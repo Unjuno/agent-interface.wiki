@@ -16,7 +16,14 @@ The detailed repository ledger is [docs/IDEAS_AND_OUTCOMES.md](https://github.co
 | Pending effects + bounded authority | Preserve unresolved effects as dependencies and bound physical authority. Finite escrow evidence is scoped; counterexamples and live distributed-system limits remain. |
 | Evidence integrity | Preserve first outcomes and counterexamples; distinguish proxies from measured tokens, bytes, performance, and task results. |
 
-## Latest reconciliation — 2026-10-02 15:09 UTC follow-up
+## Latest reconciliation — 2026-10-02 15:25 UTC follow-up
+
+Selected outcome/provenance changes; previous snapshots remain historical. This indexing task launched no experiment.
+
+- [#6616](https://github.com/Unjuno/agent-interface/issues/6616) — **Invocation-lifecycle classifier successor, not a human-reliance finding.** Merged [#6743](https://github.com/Unjuno/agent-interface/pull/6743) preserves A01 STOP_CONTAINER_SOURCE_MOUNT_EMPTY (candidate container exited before input, auditor zero/no retry) and distinct A02 HOLD_ALLOCATION_ID_MISMATCH. A02 candidate/auditor each ran once in separate pinned OrbStack containers, both exit 0; fixture auditor reconstructed 5/5 and emitted PASS_METHOD_SCOPED, but input embeds A01 ID while freeze names A02, so overall HOLD takes precedence. Raw/audit unchanged, no repair/rerun. This does not resolve original local T0-01 HOLD_PROVENANCE_PENDING, authenticate historical host receipts, or test people/GUI/model reliance. Integration is not scientific clearance; closeout explicitly does not claim PASS for an adjacent method-contract still in progress. [Outcome](https://github.com/Unjuno/agent-interface/issues/6616#issuecomment-5955435085).
+- [#6740](https://github.com/Unjuno/agent-interface/issues/6740) → [#6744](https://github.com/Unjuno/agent-interface/issues/6744) — **Selector container reproduction now has a failed launch-context allocation and a new pending successor.** #6744 documents A01 FAIL_RUNNER_IMPORT_COLLISION_NO_METHOD_RESULT: select.py shadowed standard-library select during platform.platform(), candidate ran once but wrote no method result; failed trace is retained, not support for selector efficacy. New A02 prospectively isolates import/search path and keeps frozen selector/auditor bytes, pins the same image, and plans one candidate/one mathematical audit with independently retained outputs. At review time #6744 is open, has no result comments and its latest amendment says no A02 process had started before the base check; no reproduction PASS is yet evidenced. Preserve #6003/#6042 host-only partial evidence and A01 failure separately. This is synthetic reproducibility, not calibrated priors, useful research decisions or broad portability.
+
+## Reconciliation history — 2026-10-02 15:09 UTC follow-up
 
 Selected result changes since the previous reconciliation; older snapshots below remain historical. This index-maintenance task ran no experiment.
 
