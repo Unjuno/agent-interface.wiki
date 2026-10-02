@@ -16,7 +16,14 @@ The detailed repository ledger is [docs/IDEAS_AND_OUTCOMES.md](https://github.co
 | Pending effects + bounded authority | Preserve unresolved effects as dependencies and bound physical authority. Finite escrow evidence is scoped; counterexamples and live distributed-system limits remain. |
 | Evidence integrity | Preserve first outcomes and counterexamples; distinguish proxies from measured tokens, bytes, performance, and task results. |
 
-## Latest reconciliation — 2026-10-02 14:52 UTC follow-up
+## Latest reconciliation — 2026-10-02 15:09 UTC follow-up
+
+Selected result changes since the previous reconciliation; older snapshots below remain historical. This index-maintenance task ran no experiment.
+
+- [#6536](https://github.com/Unjuno/agent-interface/issues/6536) — **Bind a short demo excerpt to master/trace evidence and the exact scope of its public claim.** Merged [#6739](https://github.com/Unjuno/agent-interface/pull/6739) retains synthetic nine-case T0 PASS_METHOD_SCOPED: claim-scoped arm D accepted two honest scoped excerpts and rejected seven unsupported/forged claims; false accepts for clip+caption / clip+master-link / hashed-EDL-only / claim-scoped arms were 7/6/2/0. Candidate and independent raw-only auditor each ran once, retries=0; five frozen corruption controls rejected, focused tests 5/5. Execution was native macOS CPython 3.14.5, not a container replication. This evaluates authored method cases only: no real video/trace, C2PA signature or validator, GUI/game/model, user media or actual task outcome; no claim that real demos are truthful or complete. [Result](https://github.com/Unjuno/agent-interface/issues/6536#issuecomment-5955056021).
+- [#5841](https://github.com/Unjuno/agent-interface/issues/5841) — **T2 independently reconstructs truth labels for the immutable T1 negative-control fixture.** Merged [#6738](https://github.com/Unjuno/agent-interface/pull/6738) records PASS_FIXTURE_DERIVED_RAW: one raw-only auditor reconstructed 56/56 rows across seven cases, zero errors; five specified mutations rejected, including a label swap that preserves aggregate counts, and six construction tests passed. T1 candidate/original auditor were not rerun or modified. Mutation tests occurred before the one-shot raw audit, a recorded sequence deviation. This strengthens support for those exact synthetic labels, not detection of every bias, production scoring, real-route results or #57 completion. Prior T0 exploratory overlap, T1 SHARED_PATH_HOLD and out-of-scope undetected sentinel/all-attempt silent bias, and separate 0/0 collision STOP remain unchanged; audit qualification does not erase those boundaries. [T2 receipt](https://github.com/Unjuno/agent-interface/issues/5841#issuecomment-5955112919).
+
+## Reconciliation history — 2026-10-02 14:52 UTC follow-up
 
 Selected updated Issue/PR evidence; earlier snapshots below remain historical, not current status. No experiment was run by this index-maintenance task.
 
